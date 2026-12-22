@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Copilot</title>
+  <link rel="manifest" href="/static/manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>Study Copilot</h1>
+      <label class="upload-btn">
+        + Upload Lecture PDF
+        <input type="file" id="pdfInput" accept=".pdf" hidden />
+      </label>
+      <p id="uploadStatus" class="status"></p>
+
+      <h3>Your Notes</h3>
+      <select id="docSelect">
+        <option value="">All Documents</option>
+      </select>
+
+      <button id="quizBtn" class="secondary-btn">Generate 5-Q Practice Quiz</button>
+    </aside>
+
+    <main class="main">
+      <div id="chatBox" class="chat-box">
+        <div class="msg bot">Upload a lecture PDF on the left, then ask any question or generate a practice quiz.</div>
+      </div>
+
+      <form id="askForm" class="input-bar">
+        <input type="text" id="questionInput" placeholder="Ask a question about your notes..." required />
+        <button type="submit">Ask</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
